@@ -77,7 +77,7 @@ FleetLedger Pro adds:
 
 **FleetLedger Pro on Gumroad, $49 one-time:**
 
-GUMROAD_URL_PLACEHOLDER
+[Get FleetLedger Pro on Gumroad](https://meitzcraft7.gumroad.com/l/aaqvbw)
 
 ## Benchmark and failure testing
 

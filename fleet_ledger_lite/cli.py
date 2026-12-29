@@ -147,7 +147,7 @@ def _cmd_demo(args: argparse.Namespace) -> int:
     return 0
 
 
-GUMROAD_URL = "https://meitzcraft7.gumroad.com"
+GUMROAD_URL = "https://meitzcraft7.gumroad.com/l/aaqvbw"
 LITE_DESCRIPTION = (
     "FleetLedger Lite (free, MIT): local-first multi-agent timeline, collision audit "
     "(FL001 lost update, FL002 clobber, FL005 rule drift, FL007 unattributed change) and rule blame, "

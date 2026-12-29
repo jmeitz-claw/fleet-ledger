@@ -32,7 +32,7 @@ fleetledger = "fleet_ledger_lite.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/jmeitz-claw/fleet-ledger"
-Gumroad = "https://meitzcraft7.gumroad.com"
+Gumroad = "https://meitzcraft7.gumroad.com/l/aaqvbw"
 
 [tool.setuptools.packages.find]
 where = ["."]

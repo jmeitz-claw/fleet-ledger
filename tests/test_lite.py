@@ -12,7 +12,7 @@ from common_checks import LiteChecks, PaidSymbolChecks, run
 
 class TestFleetLedgerLite(PaidSymbolChecks, LiteChecks, unittest.TestCase):
     main = staticmethod(main)
-    gum = "https://meitzcraft7.gumroad.com"
+    gum = "https://meitzcraft7.gumroad.com/l/aaqvbw"
     paid = [["mcp"], ["audit", "--format", "sarif"], ["audit", "-f", "pr-comment"], ["audit", "--format=sarif"]]
     package = "fleet_ledger_lite"
     allowed_modules = {
