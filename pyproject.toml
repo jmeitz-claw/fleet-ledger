@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fleet-ledger"
+version = "1.2.2"
+description = "Free offline multi-agent ledger, collision audit (lost updates, clobbers, rule drift, unattributed changes) and rule blame (FleetLedger Lite)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jon Meitz" }]
+dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.scripts]
+fleet-ledger = "fleet_ledger_lite.cli:main"
+fleetledger = "fleet_ledger_lite.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jmeitz-claw/fleet-ledger"
+Gumroad = "https://meitzcraft7.gumroad.com"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fleet_ledger_lite*"]
