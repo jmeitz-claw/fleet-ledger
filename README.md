@@ -75,7 +75,7 @@ FleetLedger Pro adds:
 - SARIF 2.1.0 and pull request comment output
 - A local stdio MCP server
 
-**FleetLedger Pro on Gumroad, $49 one-time:**
+**FleetLedger Pro on Gumroad, $29 one-time:**
 
 [Get FleetLedger Pro on Gumroad](https://meitzcraft7.gumroad.com/l/aaqvbw)
 
